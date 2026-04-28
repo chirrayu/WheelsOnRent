@@ -1,6 +1,4 @@
 # 🛵 WheelsOnRent — Campus Two-Wheeler Rental Platform
-
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![Flask](https://img.shields.io/badge/Backend-Flask%20%7C%20Eventlet-lightgrey.svg)](https://flask.palletsprojects.com/)
 [![React 18](https://img.shields.io/badge/Frontend-React%2018%20%7C%20Vite-61dafb.svg)](https://reactjs.org/)
